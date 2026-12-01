@@ -28,13 +28,14 @@ Project Workflow
 4. KPI development using DAX
 5. Dashboard development in Power BI
 
-Dashboard Preview
-
-Add dashboard screenshots in the screenshots folder.
-
 Key Insights
 
-Add the actual insights discovered from your dashboard here.
+- Analyzed sales performance across different product categories and regions.
+- Identified top-performing products based on sales metrics.
+- Evaluated revenue trends and regional sales distribution.
+- Used KPI cards to monitor key sales performance indicators.
+- Created interactive filters to explore sales data across different dimensions.
+- Developed visual reports to support data-driven business analysis.
 
 Project Files
 
